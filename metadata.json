@@ -1,0 +1,6 @@
+{
+  "name": "الماهر في قواعد النحو",
+  "description": "تطبيق تعليمي تفاعلي لتبسيط قواعد النحو والإعراب الذكي لتلاميذ مرحلة التعليم المتوسط مع ألعاب وتحديات تحفيزية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
